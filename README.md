@@ -33,3 +33,12 @@ https://medlinenclexrn.com
 ## About
 
 Medline Academy® provides structured NCLEX-RN training with a focus on clinical reasoning, exam strategy, and first-attempt success for global nursing careers.
+## Founders & Educators
+
+- Ainstin S Dennis  
+  - Website: https://ainstin.in  
+  - ORCID: https://orcid.org/0009-0000-8353-9164  
+
+- Tincy Mathew  
+  - LinkedIn: https://www.linkedin.com/in/tincymathew  
+  - Instagram: https://www.instagram.com/tincymathew.nclexrn  
