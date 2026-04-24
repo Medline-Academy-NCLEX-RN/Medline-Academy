@@ -39,6 +39,7 @@ Medline Academy® provides structured NCLEX-RN training with a focus on clinical
   - Website: https://ainstin.in  
   - ORCID: https://orcid.org/0009-0000-8353-9164  
 
-- Tincy Mathew  
-  - LinkedIn: https://www.linkedin.com/in/tincymathew  
+- Tincy Mathew
+  - LinkedIn: https://www.linkedin.com/in/tincymathew
+  - Website: https://tincymathew.com
   - Instagram: https://www.instagram.com/tincymathew.nclexrn  
