@@ -1,24 +1,21 @@
-# Medline Academy®
+# Medline Academy® | NCLEX-RN Training
 
-Medline Academy® is an NCLEX-RN and international nursing exam training institute based in Kerala, India.
+Medline Academy® is a leading NCLEX-RN coaching institute based in Kerala, India, focused on helping nurses achieve international licensure.
 
-## Training Areas
+## NCLEX-RN Training
 
-- NCLEX-RN
-- DHA
-- HAAD
-- MOH
-- NHRA
-- SNB
-- Saudi Prometric
-- Qatar Prometric
-- Oman Pearson Vue
+- Next Generation NCLEX (NGN) preparation
+- Clinical Judgment Model (CJM) training
+- Concept-based learning (No rote memorization)
+- Priority, SATA, and NGN case study strategies
+- Adaptive mock exams (CAT pattern)
+- Personalized mentorship and progress tracking
 
 ## Official Website
 
 https://medlinenclexrn.com
 
-## Official Profiles
+## Official Links
 
 - Website: https://medlinenclexrn.com
 - Student Portal: https://medlineacademy.in
@@ -28,11 +25,11 @@ https://medlinenclexrn.com
 - LinkedIn: https://www.linkedin.com/in/medlineacademy
 - Wikidata: https://www.wikidata.org/wiki/Q137376043
 
-## Founders / Educators
+## Founders
 
-- Ainstin S Dennis
-- Tincy Mathew
+- Ainstin S Dennis  
+- Tincy Mathew  
 
 ## About
 
-Medline Academy® provides structured nursing exam preparation with concept-based teaching, clinical judgment training, exam strategy, mentorship, and global nursing career guidance.
+Medline Academy® provides structured NCLEX-RN training with a focus on clinical reasoning, exam strategy, and first-attempt success for global nursing careers.
